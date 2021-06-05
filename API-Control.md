@@ -1,4 +1,5 @@
-Methods
+
+## Methods
 ### Text
 ```csharp
 Control Control.Text(string text)
