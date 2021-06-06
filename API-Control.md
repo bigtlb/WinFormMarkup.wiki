@@ -29,7 +29,8 @@ Binding<TSource, TSourceProp, TControl, TTargetProp>(
         Func<TTargetProp, TSourceProp> convertBack = null)
 ```
 Sets up a `Binding` to a `Control` property, adds it to `DataBindings`, and returns a reference to the control.
-NOTE:  `convert` and `convertBack` have not yet been implemented.
+
+> **NOTE:**  `convert` and `convertBack` have not yet been implemented.
 
 ### Binding (default text)
 ```csharp
@@ -93,4 +94,5 @@ ToFront(p)
 ```
 If the control has already been assigned to a parent, then this method calls `BrintToFront()` and returns a reference to the control.
 Otherwise, registers for the ParentChanged event, and then invokes `BringTofront()` when the control is assigned to a parent.
-NOTE:  Thread-safe.
+
+> **NOTE:**  Thread-safe.
