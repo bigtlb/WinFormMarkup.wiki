@@ -29,7 +29,8 @@ Binding<TSource, TSourceProp, TControl, TTargetProp>(
         Func<TTargetProp, TSourceProp> convertBack = null)
 ```
 Sets up a `Binding` to a `Control` property, adds it to `DataBindings`, and returns a reference to the control.
-`convert` and `convertBack` may be used to convert or format from source to target and back.
+
+> `convert` and `convertBack` may be used to convert or format from source to target and back.
 
 ### Binding (default text)
 ```csharp
