@@ -1,5 +1,19 @@
-
 ## Methods
+
+* [Anchor](#Anchor)
+* [AutoSize](#AutoSize)
+* [BackColor](#BackColor)
+* [Binding](#Binding)
+* [Binding (default text)](#Binding-default-text)
+* [Bounds](#Bounds)
+* [Controls](#Controls)
+* [Clicked](#Clicked)
+* [Dock](#Dock)
+* [Margin](#Margin)
+* [Padding](#Padding)
+* [Position](#Position)
+* [Text](#Text)
+* [ToFront](#ToFront)
 
 ### Anchor
 ```csharp
