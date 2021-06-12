@@ -13,6 +13,7 @@
 * [Padding](#Padding)
 * [Position](#Position)
 * [Text](#Text)
+* [ToBack](#ToBack)
 * [ToFront](#ToFront)
 
 ### Anchor
@@ -101,6 +102,15 @@ Sets the `Left` and `Top` properties, and returns a reference to the control.
 Control Control.Text(string text)
 ```
 Applies the string to the controls `Text` property, and returns a reference to the control.
+
+### ToBack
+```csharp
+ToBack(p)
+```
+If the control has already been assigned to a parent, then this method calls `SendToBack()` and returns a reference to the control.
+Otherwise, registers for the ParentChanged event, and then invokes `SendToBack()` when the control is assigned to a parent.
+
+> **NOTE:**  Thread-safe.
 
 ### ToFront
 ```csharp
