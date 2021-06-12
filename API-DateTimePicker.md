@@ -8,7 +8,7 @@
 ```csharp
 CustomFormat(string format)
 ```
-Sets the `CustomeFormat` property, sets the `Format` property to `DateTimePickerFormat.Custom`, and returns a reference to the control.
+Sets the `CustomFormat` property, sets the `Format` property to `DateTimePickerFormat.Custom`, and returns a reference to the control.
 
 #### Example
 ```csharp
