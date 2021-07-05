@@ -1,5 +1,13 @@
+# FormExtensions
+```csharp
+public static class FormExtensions
+```
 
-## Methods
+## Summary
+
+
+
+## Members
 
 * [AcceptButton](#AcceptButton)
 * [AutoSize](#AutoSize)
@@ -7,25 +15,50 @@
 * [StartPosition](#StartPosition)
 
 ### AcceptButton
-```csharp
-AcceptButton(Button acceptButton)
-```
-Sets the `AcceptButton` property, and returns a reference to the form.
 
+```csharp
+public static TForm AcceptButton<TForm>(this TForm form, Button acceptButton)
+    where TForm : Form
+```
+
+
+#### See Also
+* public class Button : ButtonBase
+* public class Form : ContainerControl
+* public class TForm : Form
 ### AutoSize
-```csharp
-AutoSize(bool autoSize, AutoSizeMode mode)
-```
-Sets the `AutoSize` property, sets the `AutoSizeMode` property, and returns a reference to the form.
 
+```csharp
+public static TForm AutoSize<TForm>(this TForm form, bool autoSize, AutoSizeMode mode)
+    where TForm : Form
+```
+
+
+#### See Also
+* public enum AutoSizeMode
+* public class Form : ContainerControl
+* public class TForm : Form
 ### CancelButton
-```csharp
-CancelButton(Button cancelButton)
-```
-Sets the `CancelButton` property, and returns a reference to the form.
 
-### StartPosition
 ```csharp
-StartPosition(FormStartPosition startPosition)
+public static TForm CancelButton<TForm>(this TForm form, Button cancelButton)
+    where TForm : Form
 ```
-Sets the `StartPosition` property, and returns a reference to the form.
+
+
+#### See Also
+* public class Button : ButtonBase
+* public class Form : ContainerControl
+* public class TForm : Form
+### StartPosition
+
+```csharp
+public static TForm StartPosition<TForm>(this TForm form, FormStartPosition startPosition)
+    where TForm : Form
+```
+
+
+#### See Also
+* public class Form : ContainerControl
+* public enum FormStartPosition
+* public class TForm : Form

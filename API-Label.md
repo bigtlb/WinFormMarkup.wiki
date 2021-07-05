@@ -1,9 +1,25 @@
-## Methods
+# LabelExtensions
+```csharp
+public static class LabelExtensions
+```
+
+## Summary
+
+
+
+## Members
 
 * [TextAlign](#TextAlign)
 
 ### TextAlign
+
 ```csharp
-TextAlign(ContentAlignment alignment)
+public static TLabel TextAlign<TLabel>(this TLabel label, ContentAlignment alignment)
+    where TLabel : Label
 ```
-Sets the `TextAlign` property, and returns a reference to the form.
+
+
+#### See Also
+* public enum ContentAlignment
+* public class Label : Control
+* public class TLabel : Label

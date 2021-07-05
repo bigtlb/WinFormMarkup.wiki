@@ -1,4 +1,13 @@
-## Methods
+# TableLayoutPanelExtensions
+```csharp
+public static class TableLayoutPanelExtensions
+```
+
+## Summary
+
+
+
+## Members
 
 * [ColumnStyles](#ColumnStyles)
 * [RowStyles](#RowStyles)
@@ -6,57 +15,68 @@
 * [TableLayout](#TableLayout)
 
 ### ColumnStyles
+
 ```csharp
-ColumnStyles(string columnStyles)
+public static TTableLayoutPanel ColumnStyles<TTableLayoutPanel>(
+    this TTableLayoutPanel tableLayoutPanel, string columnStyles)
+    where TTableLayoutPanel : TableLayoutPanel
 ```
-Sets the `ColumnStyles` collection, and returns a reference to the panel.
->NOTE: columnStyles is a string delimited by '|' with values for each ColumnStyle.  Values are '*' or autosize, 'nn.n%' for percent width, and 'nn.n' for absolute. width
+
+Sets the ColumnStyles collection, and returns a reference to the panel.
+
+    **NOTE:** columnStyles is a string delimited by '|' with values for each ColumnStyle. Values are '*' or autosize, 'nn.n%' for percent width, and 'nn.n' for absolute. width
+
 
 #### Examples
 ```csharp
 var panel = new TableLayoutPanel();
-
 panel.ColumnStyles("25|40%|40%|*");
 ```
 
+#### Parameters
+
+| Name | Summary |
+:-- | :--
+| tableLayoutPanel |  |
+| columnStyles |  |
+
+#### See Also
+* public class TableLayoutPanel : Panel
+* public class TTableLayoutPanel : TableLayoutPanel
 ### RowStyles
-```csharp
-RowStyles(string rowStyles)
-```
-Sets the `RowStyles` collection, and returns a reference to the panel.
->NOTE: rowStyles is a string delimited by '|' with values for each RowStyle.  Values are '*' or autosize, 'nn.n%' for percent height, and 'nn.n' for absolute height.
 
-#### Examples
 ```csharp
-var panel = new TableLayoutPanel();
-
-panel.RowStyles("25|40%|40%|*");
+public static TTableLayoutPanel RowStyles<TTableLayoutPanel>(
+    this TTableLayoutPanel tableLayoutPanel, string rowStyles)
+    where TTableLayoutPanel : TableLayoutPanel
 ```
 
+
+#### See Also
+* public class TableLayoutPanel : Panel
+* public class TTableLayoutPanel : TableLayoutPanel
 ### TableControls
+
 ```csharp
-TableControls(TableLocation[] children)
-
-public class TableLocation
-{
-    public TableLocation(int column, int row, Control control) : this(column, row, 1, 1, control){}
-    public TableLocation(int column, int row, int columnSpan, int rowSpan, Control control){}
-}
-```
-Sets the `Controls` collection and respective `Column`, `Row`, `ColumnSpan`, `RowSpan`, and returns a reference to the panel.
-
-#### Examples
-```csharp
-var panel = new TableLayoutPanel();
-
-panel.TableControls(
-    new TableLocation(0, 0, new Label("First Name")),
-    new TableLocation(1, 0, 2, 1, firstName = new TextBox()));
+public static TTableLayoutPanel TableControls<TTableLayoutPanel>(
+    this TTableLayoutPanel tableLayoutPanel, params TableLocation[] children)
+    where TTableLayoutPanel : TableLayoutPanel
 ```
 
+
+#### See Also
+* public class TableLayoutPanel : Panel
+* public class TableLocation
+* public class TTableLayoutPanel : TableLayoutPanel
 ### TableLayout
-```csharp
-TableLayout(int columnCount, int rowCount, bool autoSize)
-```
-Sets the `ColumnCount`, `RowCount`, and `AutoSize` properties, and then returns a reference to the panel.
 
+```csharp
+public static TTableLayoutPanel TableLayout<TTableLayoutPanel>(
+    this TTableLayoutPanel tableLayoutPanel, int columnCount, int rowCount, bool autoSize = true)
+    where TTableLayoutPanel : TableLayoutPanel
+```
+
+
+#### See Also
+* public class TableLayoutPanel : Panel
+* public class TTableLayoutPanel : TableLayoutPanel

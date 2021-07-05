@@ -1,9 +1,24 @@
-## Methods
+# ScrollableControlExtensions
+```csharp
+public static class ScrollableControlExtensions
+```
+
+## Summary
+
+
+
+## Members
 
 * [AutoScroll](#AutoScroll)
 
 ### AutoScroll
+
 ```csharp
-AutoScroll(bool autoScroll)
+public static TControl AutoScroll<TControl>(this TControl control, bool autoScroll)
+    where TControl : ScrollableControl
 ```
-Sets the `AutoScroll` property, and returns a reference to the form.
+
+
+#### See Also
+* public class ScrollableControl : Control
+* public class TControl : ScrollableControl
