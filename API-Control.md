@@ -427,7 +427,7 @@ public static TControl Binding<TSource, TSourceProp, TControl, TTargetProp>(this
 
 Sets up a `Binding` for a `Control.DataBindings` collection, and returns a reference to the control.
 
-    UpdateMode is OnPropertyChanged, formattingEnabled=false
+> UpdateMode is OnPropertyChanged, formattingEnabled=false
 
 #### Parameters
 
@@ -462,7 +462,7 @@ public static TControl Binding<TSource, TSourceProp, TControl>(this TControl con
 
 Sets up a `Binding` to the `Control.Text` property, and returns a reference to the control.
 
-    UpdateMode is OnPropertyChanged, formattingEnabled=false
+> UpdateMode is OnPropertyChanged, formattingEnabled=false
 
 #### Parameters
 
@@ -742,7 +742,7 @@ public static TControl Controls<TControl>(this TControl control, params Control[
 
 Adds all of the `children`to the control, and return the current control.
 
-    Any child control added with a DockStyle.Fill will be brought to front.
+> Any child control added with a DockStyle.Fill will be brought to front.
 
 #### Parameters
 
@@ -1764,7 +1764,7 @@ Sends the current control to the back of the parent controls collection.
 If the control has already been assigned to a parent, then this method calls `SendToBack()` immediately and returns a reference to the control.
 Otherwise, if hooks the `Control.ParentChanged` event, and then invokes `SendToBack()` when the parent is assigned.
 
-    **NOTE:** Thread-safe.  Automatically unhooks from event after `ParentChanged` has fired.
+> **NOTE:** Thread-safe.  Automatically unhooks from event after `ParentChanged` has fired.
 
 #### Parameters
 
@@ -1786,7 +1786,7 @@ Brings the current control to the front of the parent controls collection.
 If the control has already been assigned to a parent, then this method calls `BringToFront()` immediately and returns a reference to the control.
 Otherwise, if hooks the `Control.ParentChanged` event, and then invokes `BringToFront()` when the parent is assigned.
 
-    **NOTE:** Thread-safe.  Automatically unhooks from event after `ParentChanged` has fired.
+> **NOTE:** Thread-safe.  Automatically unhooks from event after `ParentChanged` has fired.
 
 #### Parameters
 
