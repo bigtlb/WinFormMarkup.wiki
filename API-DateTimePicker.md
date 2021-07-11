@@ -20,7 +20,8 @@ public static TDateTimePicker CustomFormat<TDateTimePicker>(this TDateTimePicker
     where TDateTimePicker : DateTimePicker
 ```
 
-Sets the `DateTimePicker.CustomFormat` property, also sets the `DateTimePicker.Format` property to `DateTimePickerFormat.Custom`, and then returns a reference to the control.
+Sets the `DateTimePicker.CustomFormat` property, also sets the `DateTimePicker.Format` property to
+`DateTimePickerFormat.Custom`, and then returns a reference to the control.
 #### Parameters
 
 | Name | Summary |
