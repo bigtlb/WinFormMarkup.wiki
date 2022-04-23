@@ -25,7 +25,7 @@ public static TTableLayoutPanel ColumnStyles<TTableLayoutPanel>(
 Sets the ColumnStyles collection, and returns a reference to the panel.
 
 > **NOTE:** columnStyles is a string delimited by '|' with values for each ColumnStyle. Values are '*' or autosize,
-> 'nn.n%' for percent width, and 'nn.n' for absolute. width
+'nn.n%' for percent width, and 'nn.n' for absolute. width
 
 
 #### Examples

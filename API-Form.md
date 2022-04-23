@@ -12,7 +12,10 @@ public static class FormExtensions
 * [AcceptButton](#AcceptButton)
 * [AutoSize](#AutoSize)
 * [CancelButton](#CancelButton)
+* [Icon](#Icon)
+* [MainMenuStrip](#MainMenuStrip)
 * [StartPosition](#StartPosition)
+* [StatusStrip](#StatusStrip)
 
 ### AcceptButton
 
@@ -50,6 +53,30 @@ public static TForm CancelButton<TForm>(this TForm form, Button cancelButton)
 * public class Button : ButtonBase
 * public class Form : ContainerControl
 * public class TForm : Form
+### Icon
+
+```csharp
+public static TForm Icon<TForm>(this TForm form, Icon icon)
+    where TForm : Form
+```
+
+
+#### See Also
+* public class Form : ContainerControl
+* public sealed class Icon : MarshalByRefObject
+* public class TForm : Form
+### MainMenuStrip
+
+```csharp
+public static TForm MainMenuStrip<TForm>(this TForm form, params ToolStripItem[] items)
+    where TForm : Form
+```
+
+
+#### See Also
+* public class Form : ContainerControl
+* public class TForm : Form
+* public abstract class ToolStripItem : Component
 ### StartPosition
 
 ```csharp
@@ -62,3 +89,15 @@ public static TForm StartPosition<TForm>(this TForm form, FormStartPosition star
 * public class Form : ContainerControl
 * public enum FormStartPosition
 * public class TForm : Form
+### StatusStrip
+
+```csharp
+public static TForm StatusStrip<TForm>(this TForm form, params ToolStripItem[] items)
+    where TForm : Form
+```
+
+
+#### See Also
+* public class Form : ContainerControl
+* public class TForm : Form
+* public abstract class ToolStripItem : Component

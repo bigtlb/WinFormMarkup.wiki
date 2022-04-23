@@ -14,14 +14,13 @@ Fluent Extensions for Controls
 * [AccessibleName](#AccessibleName)
 * [AccessibleRole](#AccessibleRole)
 * [AllowDrop](#AllowDrop)
+* [Also](#Also)
 * [Anchor](#Anchor)
 * [AutoScrollOffset](#AutoScrollOffset)
 * [AutoSize](#AutoSize)
 * [BackColor](#BackColor)
 * [BackgroundImage](#BackgroundImage)
 * [BackgroundImageLayout](#BackgroundImageLayout)
-* [Binding](#Binding)
-* [Binding](#Binding)
 * [Bounds](#Bounds)
 * [Capture](#Capture)
 * [CausesValidation](#CausesValidation)
@@ -53,6 +52,8 @@ Fluent Extensions for Controls
 * [Location](#Location)
 * [Margin](#Margin)
 * [MaximumSize](#MaximumSize)
+* [MaximumSize](#MaximumSize)
+* [MinimumSize](#MinimumSize)
 * [MinimumSize](#MinimumSize)
 * [MouseClicked](#MouseClicked)
 * [MouseDoubleClicked](#MouseDoubleClicked)
@@ -114,6 +115,7 @@ Fluent Extensions for Controls
 * [SetValidated](#SetValidated)
 * [SetVisibleChanged](#SetVisibleChanged)
 * [Site](#Site)
+* [Size](#Size)
 * [Size](#Size)
 * [TabIndex](#TabIndex)
 * [TabStop](#TabStop)
@@ -220,6 +222,18 @@ Sets the `Control.AllowDrop` property, and returns a reference to the control.
 | allowDrop |  |
 
 #### See Also
+* public class Control : Component
+* public class TControl : Control
+### Also
+
+```csharp
+public static TControl Also<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
 * public class Control : Component
 * public class TControl : Control
 ### Anchor
@@ -336,71 +350,6 @@ Sets the `Control.BackgroundImageLayout` property, and returns a reference to th
 * public class Control : Component
 * public enum ImageLayout
 * public class TControl : Control
-### Binding
-
-```csharp
-public static TControl Binding<TSource, TSourceProp, TControl, TTargetProp>(this TControl control, 
-    TSource source, Expression<Func<TSource, TSourceProp>> sourceProp, 
-    Expression<Func<TControl, TTargetProp>> targetProp, 
-    Func<TSourceProp, TTargetProp>? convert = null, 
-    Func<TTargetProp, TSourceProp>? convertBack = null)
-    where TControl : Control
-```
-
-Sets up a `Binding` for a `Control.DataBindings` collection, and returns a reference to the control.
-
-> UpdateMode is OnPropertyChanged, formattingEnabled=false
-
-#### Parameters
-
-| Name | Summary |
-:-- | :--
-| control | Target of the data binding |
-| source | Source of the data binding |
-| sourceProp | A lambda expression accessing the source property (path derived through reflection and can be<br>several levels deep) |
-| targetProp | A lambda expression accessing the direct target property (must be a member accessor). |
-| convert | If present, hooks the `Binding.Format` event. |
-| convertBack | If present, hooks the `Binding.Parse` event. |
-
-#### See Also
-* public class Control : Component
-* public class Expression : LambdaExpression
-* public class Expression : LambdaExpression
-* public delegate TSourceProp Func(TSource arg);
-* public delegate TTargetProp Func(TControl arg);
-* public delegate TTargetProp Func(TSourceProp arg);
-* public delegate TSourceProp Func(TTargetProp arg);
-* public class TControl : Control
-* public class TSource
-* public class TSourceProp
-* public class TTargetProp
-### Binding
-
-```csharp
-public static TControl Binding<TSource, TSourceProp, TControl>(this TControl control, 
-    TSource source, Expression<Func<TSource, TSourceProp>> sourceProp)
-    where TControl : Control
-```
-
-Sets up a `Binding` to the `Control.Text` property, and returns a reference to the control.
-
-> UpdateMode is OnPropertyChanged, formattingEnabled=false
-
-#### Parameters
-
-| Name | Summary |
-:-- | :--
-| control |  |
-| source | Source of the data binding |
-| sourceProp | A lambda expression accessing the source property (path derived through reflection and can be<br>several levels deep) |
-
-#### See Also
-* public class Control : Component
-* public class Expression : LambdaExpression
-* public delegate TSourceProp Func(TSource arg);
-* public class TControl : Control
-* public class TSource
-* public class TSourceProp
 ### Bounds
 
 ```csharp
@@ -862,6 +811,17 @@ public static TControl MaximumSize<TControl>(this TControl control, Size size)
 * public class Control : Component
 * public struct Size
 * public class TControl : Control
+### MaximumSize
+
+```csharp
+public static TControl MaximumSize<TControl>(this TControl control, int width, int height)
+    where TControl : Control
+```
+
+
+#### See Also
+* public class Control : Component
+* public class TControl : Control
 ### MinimumSize
 
 ```csharp
@@ -873,6 +833,17 @@ public static TControl MinimumSize<TControl>(this TControl control, Size size)
 #### See Also
 * public class Control : Component
 * public struct Size
+* public class TControl : Control
+### MinimumSize
+
+```csharp
+public static TControl MinimumSize<TControl>(this TControl control, int width, int height)
+    where TControl : Control
+```
+
+
+#### See Also
+* public class Control : Component
 * public class TControl : Control
 ### MouseClicked
 
@@ -1741,6 +1712,17 @@ public static TControl Size<TControl>(this TControl control, Size size)
 #### See Also
 * public class Control : Component
 * public struct Size
+* public class TControl : Control
+### Size
+
+```csharp
+public static TControl Size<TControl>(this TControl control, int width, int height)
+    where TControl : Control
+```
+
+
+#### See Also
+* public class Control : Component
 * public class TControl : Control
 ### TabIndex
 
