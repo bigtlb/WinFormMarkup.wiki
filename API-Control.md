@@ -31,6 +31,7 @@ Fluent Extensions for Controls
 * [Dock](#Dock)
 * [Enabled](#Enabled)
 * [Font](#Font)
+* [FontSize](#FontSize)
 * [ForeColor](#ForeColor)
 * [Height](#Height)
 * [ImeMode](#ImeMode)
@@ -524,6 +525,17 @@ public static TControl Font<TControl>(this TControl control, Font font)
 #### See Also
 * public class Control : Component
 * public sealed class Font : MarshalByRefObject
+* public class TControl : Control
+### FontSize
+
+```csharp
+public static TControl FontSize<TControl>(this TControl control, int size)
+    where TControl : Control
+```
+
+
+#### See Also
+* public class Control : Component
 * public class TControl : Control
 ### ForeColor
 
