@@ -10,7 +10,7 @@ public static class TreeViewExtension
 ## Members
 
 * [Nodes](#Nodes)
-* [SetAfterSelect](#SetAfterSelect)
+* [OnAfterSelect](#OnAfterSelect)
 
 ### Nodes
 
@@ -24,10 +24,10 @@ public static TTreeView Nodes<TTreeView>(this TTreeView treeView, params TreeNod
 * public class TreeNode : MarshalByRefObject
 * public class TreeView : Control
 * public class TTreeView : TreeView
-### SetAfterSelect
+### OnAfterSelect
 
 ```csharp
-public static TTreeView SetAfterSelect<TTreeView>(this TTreeView treeView, Action<TreeNode> action)
+public static TTreeView OnAfterSelect<TTreeView>(this TTreeView treeView, Action<TreeNode> action)
     where TTreeView : TreeView
 ```
 

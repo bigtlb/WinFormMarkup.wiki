@@ -9,13 +9,13 @@ Fluent extensions for CommonDialogs
 
 ## Members
 
-* [HelpRequested](#HelpRequested)
+* [OnHelpRequest](#OnHelpRequest)
 * [Show](#Show)
 
-### HelpRequested
+### OnHelpRequest
 
 ```csharp
-public static TCommonDialog HelpRequested<TCommonDialog>(this TCommonDialog dialog, 
+public static TCommonDialog OnHelpRequest<TCommonDialog>(this TCommonDialog dialog, 
     Action<TCommonDialog> action)
     where TCommonDialog : CommonDialog
 ```

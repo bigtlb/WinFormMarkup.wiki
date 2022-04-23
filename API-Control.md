@@ -24,28 +24,17 @@ Fluent Extensions for Controls
 * [Bounds](#Bounds)
 * [Capture](#Capture)
 * [CausesValidation](#CausesValidation)
-* [ChangeUICues](#ChangeUICues)
-* [Clicked](#Clicked)
 * [ClientSize](#ClientSize)
 * [ContextMenuStrip](#ContextMenuStrip)
 * [Controls](#Controls)
 * [Cursor](#Cursor)
 * [Dock](#Dock)
-* [DoubleClicked](#DoubleClicked)
 * [Enabled](#Enabled)
-* [Entered](#Entered)
 * [Font](#Font)
 * [ForeColor](#ForeColor)
-* [GiveFeedback](#GiveFeedback)
-* [GotFocus](#GotFocus)
 * [Height](#Height)
 * [ImeMode](#ImeMode)
-* [ImeModeChanged](#ImeModeChanged)
 * [IsAccessible](#IsAccessible)
-* [KeyDown](#KeyDown)
-* [KeyPress](#KeyPress)
-* [KeyUp](#KeyUp)
-* [Layout](#Layout)
 * [Leave](#Leave)
 * [Left](#Left)
 * [Location](#Location)
@@ -55,65 +44,76 @@ Fluent Extensions for Controls
 * [MaximumSize](#MaximumSize)
 * [MinimumSize](#MinimumSize)
 * [MinimumSize](#MinimumSize)
-* [MouseClicked](#MouseClicked)
-* [MouseDoubleClicked](#MouseDoubleClicked)
-* [MouseDown](#MouseDown)
-* [MouseEnter](#MouseEnter)
-* [MouseHover](#MouseHover)
-* [MouseLeave](#MouseLeave)
-* [MouseMove](#MouseMove)
-* [MouseUp](#MouseUp)
-* [MouseWheel](#MouseWheel)
-* [Move](#Move)
 * [Name](#Name)
+* [OnAutoSizeChanged](#OnAutoSizeChanged)
+* [OnBackColorChanged](#OnBackColorChanged)
+* [OnBackgroundImageChanged](#OnBackgroundImageChanged)
+* [OnBackgroundImageLayoutChanged](#OnBackgroundImageLayoutChanged)
+* [OnBindingContextChanged](#OnBindingContextChanged)
+* [OnCausesValidationChanged](#OnCausesValidationChanged)
+* [OnChangeUICues](#OnChangeUICues)
+* [OnClick](#OnClick)
+* [OnClientSizeChanged](#OnClientSizeChanged)
+* [OnContextMenuStripChanged](#OnContextMenuStripChanged)
+* [OnControlAdded](#OnControlAdded)
+* [OnControlRemoved](#OnControlRemoved)
+* [OnCursorChanged](#OnCursorChanged)
+* [OnDockChanged](#OnDockChanged)
+* [OnDoubleClick](#OnDoubleClick)
+* [OnDragDrop](#OnDragDrop)
+* [OnDragEnter](#OnDragEnter)
+* [OnDragLeave](#OnDragLeave)
+* [OnDragOver](#OnDragOver)
+* [OnEnabledChanged](#OnEnabledChanged)
+* [OnEnter](#OnEnter)
+* [OnFontChanged](#OnFontChanged)
+* [OnForeColorChanged](#OnForeColorChanged)
+* [OnGiveFeedback](#OnGiveFeedback)
+* [OnGotFocus](#OnGotFocus)
+* [OnHandleCreated](#OnHandleCreated)
+* [OnHandleDestroyed](#OnHandleDestroyed)
+* [OnHelpRequested](#OnHelpRequested)
+* [OnImeModeChanged](#OnImeModeChanged)
+* [OnInvalidated](#OnInvalidated)
+* [OnKeyDown](#OnKeyDown)
+* [OnKeyPress](#OnKeyPress)
+* [OnKeyUp](#OnKeyUp)
+* [OnLayout](#OnLayout)
+* [OnLocationChanged](#OnLocationChanged)
+* [OnLostFocus](#OnLostFocus)
+* [OnMarginChanged](#OnMarginChanged)
+* [OnMouseCaptureChanged](#OnMouseCaptureChanged)
+* [OnMouseClick](#OnMouseClick)
+* [OnMouseDoubleClick](#OnMouseDoubleClick)
+* [OnMouseDown](#OnMouseDown)
+* [OnMouseEnter](#OnMouseEnter)
+* [OnMouseHover](#OnMouseHover)
+* [OnMouseLeave](#OnMouseLeave)
+* [OnMouseMove](#OnMouseMove)
+* [OnMouseUp](#OnMouseUp)
+* [OnMouseWheel](#OnMouseWheel)
+* [OnMove](#OnMove)
+* [OnPaddingChanged](#OnPaddingChanged)
+* [OnPaint](#OnPaint)
+* [OnParentChanged](#OnParentChanged)
+* [OnPreviewKeyDown](#OnPreviewKeyDown)
+* [OnQueryAccessibilityHelp](#OnQueryAccessibilityHelp)
+* [OnQueryContinueDrag](#OnQueryContinueDrag)
+* [OnRegionChanged](#OnRegionChanged)
+* [OnResize](#OnResize)
+* [ONRightToLeftChanged](#ONRightToLeftChanged)
+* [OnSizeChanged](#OnSizeChanged)
+* [OnStyleChanged](#OnStyleChanged)
+* [OnSystemColorsChanged](#OnSystemColorsChanged)
+* [OnTabIndexChanged](#OnTabIndexChanged)
+* [OnTabStopChanged](#OnTabStopChanged)
+* [OnTextChanged](#OnTextChanged)
+* [OnValidated](#OnValidated)
+* [OnVisibleChanged](#OnVisibleChanged)
 * [Padding](#Padding)
-* [Paint](#Paint)
 * [Parent](#Parent)
-* [PreviewKeyDown](#PreviewKeyDown)
-* [QueryAccessibilityHelp](#QueryAccessibilityHelp)
-* [QueryContinueDrag](#QueryContinueDrag)
 * [Region](#Region)
-* [Resize](#Resize)
 * [RightToLeft](#RightToLeft)
-* [SetAutoSizeChanged](#SetAutoSizeChanged)
-* [SetBackColorChanged](#SetBackColorChanged)
-* [SetBackgroundImageChanged](#SetBackgroundImageChanged)
-* [SetBackgroundImageLayoutChanged](#SetBackgroundImageLayoutChanged)
-* [SetBindingContextChanged](#SetBindingContextChanged)
-* [SetCausesValidationChanged](#SetCausesValidationChanged)
-* [SetClientSizeChanged](#SetClientSizeChanged)
-* [SetContextMenuStripChanged](#SetContextMenuStripChanged)
-* [SetControlAdded](#SetControlAdded)
-* [SetControlRemoved](#SetControlRemoved)
-* [SetCursorChanged](#SetCursorChanged)
-* [SetDockChanged](#SetDockChanged)
-* [SetDragDrop](#SetDragDrop)
-* [SetDragEnter](#SetDragEnter)
-* [SetDragLeave](#SetDragLeave)
-* [SetDragOver](#SetDragOver)
-* [SetEnabledChanged](#SetEnabledChanged)
-* [SetFontChanged](#SetFontChanged)
-* [SetForeColorChanged](#SetForeColorChanged)
-* [SetHandleCreated](#SetHandleCreated)
-* [SetHandleDestroyed](#SetHandleDestroyed)
-* [SetHelpRequested](#SetHelpRequested)
-* [SetInvalidated](#SetInvalidated)
-* [SetLocationChanged](#SetLocationChanged)
-* [SetLostFocus](#SetLostFocus)
-* [SetMarginChanged](#SetMarginChanged)
-* [SetMouseCaptureChanged](#SetMouseCaptureChanged)
-* [SetPaddingChanged](#SetPaddingChanged)
-* [SetParentChanged](#SetParentChanged)
-* [SetRegionChanged](#SetRegionChanged)
-* [SetRightToLeftChanged](#SetRightToLeftChanged)
-* [SetSizeChanged](#SetSizeChanged)
-* [SetStyleChanged](#SetStyleChanged)
-* [SetSystemColorsChanged](#SetSystemColorsChanged)
-* [SetTabIndexChanged](#SetTabIndexChanged)
-* [SetTabStopChanged](#SetTabStopChanged)
-* [SetTextChanged](#SetTextChanged)
-* [SetValidated](#SetValidated)
-* [SetVisibleChanged](#SetVisibleChanged)
 * [Site](#Site)
 * [Size](#Size)
 * [Size](#Size)
@@ -404,46 +404,6 @@ Sets the `Control.CausesValidation` property, and returns a reference to the con
 #### See Also
 * public class Control : Component
 * public class TControl : Control
-### ChangeUICues
-
-```csharp
-public static TControl ChangeUICues<TControl>(this TControl control, 
-    Action<TControl, UICuesEventArgs> action)
-    where TControl : Control
-```
-
-Hooks the `Control.ChangeUICues` event to call the provided `action`, and returns a reference to the control.
-#### Parameters
-
-| Name | Summary |
-:-- | :--
-| control |  |
-| action |  |
-
-#### See Also
-* public delegate void Action(TControl arg1, UICuesEventArgs arg2);
-* public class Control : Component
-* public class TControl : Control
-* public class UICuesEventArgs : EventArgs
-### Clicked
-
-```csharp
-public static TControl Clicked<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-Hooks the `Control.Click` event to call the provided `action`, and returns a reference to the control.
-#### Parameters
-
-| Name | Summary |
-:-- | :--
-| control |  |
-| action |  |
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
 ### ClientSize
 
 ```csharp
@@ -542,25 +502,6 @@ Sets the `Control.Dock` property, and returns a reference to the control.
 * public class Control : Component
 * public enum DockStyle
 * public class TControl : Control
-### DoubleClicked
-
-```csharp
-public static TControl DoubleClicked<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-Hooks the `Control.DoubleClick` event to call the provided `action`, and returns a reference to the control.
-#### Parameters
-
-| Name | Summary |
-:-- | :--
-| control |  |
-| action |  |
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
 ### Enabled
 
 ```csharp
@@ -570,18 +511,6 @@ public static TControl Enabled<TControl>(this TControl control, bool enabled)
 
 
 #### See Also
-* public class Control : Component
-* public class TControl : Control
-### Entered
-
-```csharp
-public static TControl Entered<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
 * public class Control : Component
 * public class TControl : Control
 ### Font
@@ -608,32 +537,6 @@ public static TControl ForeColor<TControl>(this TControl control, Color foreColo
 * public struct Color
 * public class Control : Component
 * public class TControl : Control
-### GiveFeedback
-
-```csharp
-public static TControl GiveFeedback<TControl>(this TControl control, 
-    Action<TControl, GiveFeedbackEventArgs> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl arg1, GiveFeedbackEventArgs arg2);
-* public class Control : Component
-* public class GiveFeedbackEventArgs : EventArgs
-* public class TControl : Control
-### GotFocus
-
-```csharp
-public static TControl GotFocus<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
 ### Height
 
 ```csharp
@@ -657,18 +560,6 @@ public static TControl ImeMode<TControl>(this TControl control, ImeMode mode)
 * public class Control : Component
 * public enum ImeMode
 * public class TControl : Control
-### ImeModeChanged
-
-```csharp
-public static TControl ImeModeChanged<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
 ### IsAccessible
 
 ```csharp
@@ -679,61 +570,6 @@ public static TControl IsAccessible<TControl>(this TControl control, bool isAcce
 
 #### See Also
 * public class Control : Component
-* public class TControl : Control
-### KeyDown
-
-```csharp
-public static TControl KeyDown<TControl>(this TControl control, 
-    Action<TControl, KeyEventArgs> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl arg1, KeyEventArgs arg2);
-* public class Control : Component
-* public class KeyEventArgs : EventArgs
-* public class TControl : Control
-### KeyPress
-
-```csharp
-public static TControl KeyPress<TControl>(this TControl control, 
-    Action<TControl, KeyPressEventArgs> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl arg1, KeyPressEventArgs arg2);
-* public class Control : Component
-* public class KeyPressEventArgs : EventArgs
-* public class TControl : Control
-### KeyUp
-
-```csharp
-public static TControl KeyUp<TControl>(this TControl control, Action<TControl, KeyEventArgs> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl arg1, KeyEventArgs arg2);
-* public class Control : Component
-* public class KeyEventArgs : EventArgs
-* public class TControl : Control
-### Layout
-
-```csharp
-public static TControl Layout<TControl>(this TControl control, 
-    Action<TControl, LayoutEventArgs> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl arg1, LayoutEventArgs arg2);
-* public class Control : Component
-* public sealed class LayoutEventArgs : EventArgs
 * public class TControl : Control
 ### Leave
 
@@ -845,138 +681,6 @@ public static TControl MinimumSize<TControl>(this TControl control, int width, i
 #### See Also
 * public class Control : Component
 * public class TControl : Control
-### MouseClicked
-
-```csharp
-public static TControl MouseClicked<TControl>(this TControl control, 
-    Action<TControl, MouseEventArgs> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl arg1, MouseEventArgs arg2);
-* public class Control : Component
-* public class MouseEventArgs : EventArgs
-* public class TControl : Control
-### MouseDoubleClicked
-
-```csharp
-public static TControl MouseDoubleClicked<TControl>(this TControl control, 
-    Action<TControl, MouseEventArgs> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl arg1, MouseEventArgs arg2);
-* public class Control : Component
-* public class MouseEventArgs : EventArgs
-* public class TControl : Control
-### MouseDown
-
-```csharp
-public static TControl MouseDown<TControl>(this TControl control, 
-    Action<TControl, MouseEventArgs> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl arg1, MouseEventArgs arg2);
-* public class Control : Component
-* public class MouseEventArgs : EventArgs
-* public class TControl : Control
-### MouseEnter
-
-```csharp
-public static TControl MouseEnter<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### MouseHover
-
-```csharp
-public static TControl MouseHover<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### MouseLeave
-
-```csharp
-public static TControl MouseLeave<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### MouseMove
-
-```csharp
-public static TControl MouseMove<TControl>(this TControl control, 
-    Action<TControl, MouseEventArgs> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl arg1, MouseEventArgs arg2);
-* public class Control : Component
-* public class MouseEventArgs : EventArgs
-* public class TControl : Control
-### MouseUp
-
-```csharp
-public static TControl MouseUp<TControl>(this TControl control, 
-    Action<TControl, MouseEventArgs> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl arg1, MouseEventArgs arg2);
-* public class Control : Component
-* public class MouseEventArgs : EventArgs
-* public class TControl : Control
-### MouseWheel
-
-```csharp
-public static TControl MouseWheel<TControl>(this TControl control, 
-    Action<TControl, MouseEventArgs> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl arg1, MouseEventArgs arg2);
-* public class Control : Component
-* public class MouseEventArgs : EventArgs
-* public class TControl : Control
-### Move
-
-```csharp
-public static TControl Move<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
 ### Name
 
 ```csharp
@@ -986,6 +690,950 @@ public static TControl Name<TControl>(this TControl control, string name)
 
 
 #### See Also
+* public class Control : Component
+* public class TControl : Control
+### OnAutoSizeChanged
+
+```csharp
+public static TControl OnAutoSizeChanged<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+Hooks the `Control.AutoSizeChanged` event to call the provided `action`, and returns a reference to the control.
+#### Parameters
+
+| Name | Summary |
+:-- | :--
+| control |  |
+| action |  |
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnBackColorChanged
+
+```csharp
+public static TControl OnBackColorChanged<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+Hooks the `Control.BackColorChanged` event to call the provided `action`, and returns a reference to the control.
+#### Parameters
+
+| Name | Summary |
+:-- | :--
+| control |  |
+| action |  |
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnBackgroundImageChanged
+
+```csharp
+public static TControl OnBackgroundImageChanged<TControl>(this TControl control, 
+    Action<TControl> action)
+    where TControl : Control
+```
+
+Hooks the `Control.BackgroundImageChanged` event to call the provided `action`, and returns a reference to the
+control.
+#### Parameters
+
+| Name | Summary |
+:-- | :--
+| control |  |
+| action |  |
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnBackgroundImageLayoutChanged
+
+```csharp
+public static TControl OnBackgroundImageLayoutChanged<TControl>(this TControl control, 
+    Action<TControl> action)
+    where TControl : Control
+```
+
+Hooks the `Control.BackgroundImageLayoutChanged` event to call the provided `action`, and returns a reference to
+the control.
+#### Parameters
+
+| Name | Summary |
+:-- | :--
+| control |  |
+| action |  |
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnBindingContextChanged
+
+```csharp
+public static TControl OnBindingContextChanged<TControl>(this TControl control, 
+    Action<TControl> action)
+    where TControl : Control
+```
+
+Hooks the `Control.BindingContextChanged` event to call the provided `action`, and returns a reference to the
+control.
+#### Parameters
+
+| Name | Summary |
+:-- | :--
+| control |  |
+| action |  |
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnCausesValidationChanged
+
+```csharp
+public static TControl OnCausesValidationChanged<TControl>(this TControl control, 
+    Action<TControl> action)
+    where TControl : Control
+```
+
+Hooks the `Control.CausesValidationChanged` event to call the provided `action`, and returns a reference to the
+control.
+#### Parameters
+
+| Name | Summary |
+:-- | :--
+| control |  |
+| action |  |
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnChangeUICues
+
+```csharp
+public static TControl OnChangeUICues<TControl>(this TControl control, 
+    Action<TControl, UICuesEventArgs> action)
+    where TControl : Control
+```
+
+Hooks the `Control.ChangeUICues` event to call the provided `action`, and returns a reference to the control.
+#### Parameters
+
+| Name | Summary |
+:-- | :--
+| control |  |
+| action |  |
+
+#### See Also
+* public delegate void Action(TControl arg1, UICuesEventArgs arg2);
+* public class Control : Component
+* public class TControl : Control
+* public class UICuesEventArgs : EventArgs
+### OnClick
+
+```csharp
+public static TControl OnClick<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+Hooks the `Control.Click` event to call the provided `action`, and returns a reference to the control.
+#### Parameters
+
+| Name | Summary |
+:-- | :--
+| control |  |
+| action |  |
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnClientSizeChanged
+
+```csharp
+public static TControl OnClientSizeChanged<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+Hooks the `Control.ClientSizeChanged` event to call the provided `action`, and returns a reference to the control.
+#### Parameters
+
+| Name | Summary |
+:-- | :--
+| control |  |
+| action |  |
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnContextMenuStripChanged
+
+```csharp
+public static TControl OnContextMenuStripChanged<TControl>(this TControl control, 
+    Action<TControl> action)
+    where TControl : Control
+```
+
+Hooks the `Control.ContextMenuStripChanged` event to call the provided `action`, and returns a reference to the
+control.
+#### Parameters
+
+| Name | Summary |
+:-- | :--
+| control |  |
+| action |  |
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnControlAdded
+
+```csharp
+public static TControl OnControlAdded<TControl>(this TControl control, 
+    Action<TControl, ControlEventArgs> action)
+    where TControl : Control
+```
+
+Hooks the `Control.ControlAdded` event to call the provided `action`, and returns a reference to the control.
+#### Parameters
+
+| Name | Summary |
+:-- | :--
+| control |  |
+| action |  |
+
+#### See Also
+* public delegate void Action(TControl arg1, ControlEventArgs arg2);
+* public class Control : Component
+* public class ControlEventArgs : EventArgs
+* public class TControl : Control
+### OnControlRemoved
+
+```csharp
+public static TControl OnControlRemoved<TControl>(this TControl control, 
+    Action<TControl, ControlEventArgs> action)
+    where TControl : Control
+```
+
+Hooks the `Control.ControlRemoved` event to call the provided `action`, and returns a reference to the control.
+#### Parameters
+
+| Name | Summary |
+:-- | :--
+| control |  |
+| action |  |
+
+#### See Also
+* public delegate void Action(TControl arg1, ControlEventArgs arg2);
+* public class Control : Component
+* public class ControlEventArgs : EventArgs
+* public class TControl : Control
+### OnCursorChanged
+
+```csharp
+public static TControl OnCursorChanged<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+Hooks the `Control.CursorChanged` event to call the provided `action`, and returns a reference to the control.
+#### Parameters
+
+| Name | Summary |
+:-- | :--
+| control |  |
+| action |  |
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnDockChanged
+
+```csharp
+public static TControl OnDockChanged<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+Hooks the `Control.DockChanged` event to call the provided `action`, and returns a reference to the control.
+#### Parameters
+
+| Name | Summary |
+:-- | :--
+| control |  |
+| action |  |
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnDoubleClick
+
+```csharp
+public static TControl OnDoubleClick<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+Hooks the `Control.DoubleClick` event to call the provided `action`, and returns a reference to the control.
+#### Parameters
+
+| Name | Summary |
+:-- | :--
+| control |  |
+| action |  |
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnDragDrop
+
+```csharp
+public static TControl OnDragDrop<TControl>(this TControl control, 
+    Action<TControl, DragEventArgs> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl arg1, DragEventArgs arg2);
+* public class Control : Component
+* public class DragEventArgs : EventArgs
+* public class TControl : Control
+### OnDragEnter
+
+```csharp
+public static TControl OnDragEnter<TControl>(this TControl control, 
+    Action<TControl, DragEventArgs> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl arg1, DragEventArgs arg2);
+* public class Control : Component
+* public class DragEventArgs : EventArgs
+* public class TControl : Control
+### OnDragLeave
+
+```csharp
+public static TControl OnDragLeave<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnDragOver
+
+```csharp
+public static TControl OnDragOver<TControl>(this TControl control, 
+    Action<TControl, DragEventArgs> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl arg1, DragEventArgs arg2);
+* public class Control : Component
+* public class DragEventArgs : EventArgs
+* public class TControl : Control
+### OnEnabledChanged
+
+```csharp
+public static TControl OnEnabledChanged<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnEnter
+
+```csharp
+public static TControl OnEnter<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnFontChanged
+
+```csharp
+public static TControl OnFontChanged<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnForeColorChanged
+
+```csharp
+public static TControl OnForeColorChanged<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnGiveFeedback
+
+```csharp
+public static TControl OnGiveFeedback<TControl>(this TControl control, 
+    Action<TControl, GiveFeedbackEventArgs> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl arg1, GiveFeedbackEventArgs arg2);
+* public class Control : Component
+* public class GiveFeedbackEventArgs : EventArgs
+* public class TControl : Control
+### OnGotFocus
+
+```csharp
+public static TControl OnGotFocus<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnHandleCreated
+
+```csharp
+public static TControl OnHandleCreated<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnHandleDestroyed
+
+```csharp
+public static TControl OnHandleDestroyed<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnHelpRequested
+
+```csharp
+public static TControl OnHelpRequested<TControl>(this TControl control, 
+    Action<TControl, HelpEventArgs> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl arg1, HelpEventArgs arg2);
+* public class Control : Component
+* public class HelpEventArgs : EventArgs
+* public class TControl : Control
+### OnImeModeChanged
+
+```csharp
+public static TControl OnImeModeChanged<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnInvalidated
+
+```csharp
+public static TControl OnInvalidated<TControl>(this TControl control, 
+    Action<TControl, InvalidateEventArgs> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl arg1, InvalidateEventArgs arg2);
+* public class Control : Component
+* public class InvalidateEventArgs : EventArgs
+* public class TControl : Control
+### OnKeyDown
+
+```csharp
+public static TControl OnKeyDown<TControl>(this TControl control, 
+    Action<TControl, KeyEventArgs> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl arg1, KeyEventArgs arg2);
+* public class Control : Component
+* public class KeyEventArgs : EventArgs
+* public class TControl : Control
+### OnKeyPress
+
+```csharp
+public static TControl OnKeyPress<TControl>(this TControl control, 
+    Action<TControl, KeyPressEventArgs> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl arg1, KeyPressEventArgs arg2);
+* public class Control : Component
+* public class KeyPressEventArgs : EventArgs
+* public class TControl : Control
+### OnKeyUp
+
+```csharp
+public static TControl OnKeyUp<TControl>(this TControl control, 
+    Action<TControl, KeyEventArgs> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl arg1, KeyEventArgs arg2);
+* public class Control : Component
+* public class KeyEventArgs : EventArgs
+* public class TControl : Control
+### OnLayout
+
+```csharp
+public static TControl OnLayout<TControl>(this TControl control, 
+    Action<TControl, LayoutEventArgs> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl arg1, LayoutEventArgs arg2);
+* public class Control : Component
+* public sealed class LayoutEventArgs : EventArgs
+* public class TControl : Control
+### OnLocationChanged
+
+```csharp
+public static TControl OnLocationChanged<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnLostFocus
+
+```csharp
+public static TControl OnLostFocus<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnMarginChanged
+
+```csharp
+public static TControl OnMarginChanged<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnMouseCaptureChanged
+
+```csharp
+public static TControl OnMouseCaptureChanged<TControl>(this TControl control, 
+    Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnMouseClick
+
+```csharp
+public static TControl OnMouseClick<TControl>(this TControl control, 
+    Action<TControl, MouseEventArgs> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl arg1, MouseEventArgs arg2);
+* public class Control : Component
+* public class MouseEventArgs : EventArgs
+* public class TControl : Control
+### OnMouseDoubleClick
+
+```csharp
+public static TControl OnMouseDoubleClick<TControl>(this TControl control, 
+    Action<TControl, MouseEventArgs> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl arg1, MouseEventArgs arg2);
+* public class Control : Component
+* public class MouseEventArgs : EventArgs
+* public class TControl : Control
+### OnMouseDown
+
+```csharp
+public static TControl OnMouseDown<TControl>(this TControl control, 
+    Action<TControl, MouseEventArgs> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl arg1, MouseEventArgs arg2);
+* public class Control : Component
+* public class MouseEventArgs : EventArgs
+* public class TControl : Control
+### OnMouseEnter
+
+```csharp
+public static TControl OnMouseEnter<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnMouseHover
+
+```csharp
+public static TControl OnMouseHover<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnMouseLeave
+
+```csharp
+public static TControl OnMouseLeave<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnMouseMove
+
+```csharp
+public static TControl OnMouseMove<TControl>(this TControl control, 
+    Action<TControl, MouseEventArgs> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl arg1, MouseEventArgs arg2);
+* public class Control : Component
+* public class MouseEventArgs : EventArgs
+* public class TControl : Control
+### OnMouseUp
+
+```csharp
+public static TControl OnMouseUp<TControl>(this TControl control, 
+    Action<TControl, MouseEventArgs> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl arg1, MouseEventArgs arg2);
+* public class Control : Component
+* public class MouseEventArgs : EventArgs
+* public class TControl : Control
+### OnMouseWheel
+
+```csharp
+public static TControl OnMouseWheel<TControl>(this TControl control, 
+    Action<TControl, MouseEventArgs> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl arg1, MouseEventArgs arg2);
+* public class Control : Component
+* public class MouseEventArgs : EventArgs
+* public class TControl : Control
+### OnMove
+
+```csharp
+public static TControl OnMove<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnPaddingChanged
+
+```csharp
+public static TControl OnPaddingChanged<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnPaint
+
+```csharp
+public static TControl OnPaint<TControl>(this TControl control, 
+    Action<TControl, PaintEventArgs> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl arg1, PaintEventArgs arg2);
+* public class Control : Component
+* public class PaintEventArgs : EventArgs
+* public class TControl : Control
+### OnParentChanged
+
+```csharp
+public static TControl OnParentChanged<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnPreviewKeyDown
+
+```csharp
+public static TControl OnPreviewKeyDown<TControl>(this TControl control, 
+    Action<TControl, PreviewKeyDownEventArgs> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl arg1, PreviewKeyDownEventArgs arg2);
+* public class Control : Component
+* public class PreviewKeyDownEventArgs : EventArgs
+* public class TControl : Control
+### OnQueryAccessibilityHelp
+
+```csharp
+public static TControl OnQueryAccessibilityHelp<TControl>(this TControl control, 
+    Action<TControl, QueryAccessibilityHelpEventArgs> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl arg1, QueryAccessibilityHelpEventArgs arg2);
+* public class Control : Component
+* public class QueryAccessibilityHelpEventArgs : EventArgs
+* public class TControl : Control
+### OnQueryContinueDrag
+
+```csharp
+public static TControl OnQueryContinueDrag<TControl>(this TControl control, 
+    Action<TControl, QueryContinueDragEventArgs> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl arg1, QueryContinueDragEventArgs arg2);
+* public class Control : Component
+* public class QueryContinueDragEventArgs : EventArgs
+* public class TControl : Control
+### OnRegionChanged
+
+```csharp
+public static TControl OnRegionChanged<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnResize
+
+```csharp
+public static TControl OnResize<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### ONRightToLeftChanged
+
+```csharp
+public static TControl ONRightToLeftChanged<TControl>(this TControl control, 
+    Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnSizeChanged
+
+```csharp
+public static TControl OnSizeChanged<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnStyleChanged
+
+```csharp
+public static TControl OnStyleChanged<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnSystemColorsChanged
+
+```csharp
+public static TControl OnSystemColorsChanged<TControl>(this TControl control, 
+    Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnTabIndexChanged
+
+```csharp
+public static TControl OnTabIndexChanged<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnTabStopChanged
+
+```csharp
+public static TControl OnTabStopChanged<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnTextChanged
+
+```csharp
+public static TControl OnTextChanged<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnValidated
+
+```csharp
+public static TControl OnValidated<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
+* public class Control : Component
+* public class TControl : Control
+### OnVisibleChanged
+
+```csharp
+public static TControl OnVisibleChanged<TControl>(this TControl control, Action<TControl> action)
+    where TControl : Control
+```
+
+
+#### See Also
+* public delegate void Action(TControl obj);
 * public class Control : Component
 * public class TControl : Control
 ### Padding
@@ -1006,20 +1654,6 @@ Sets the `Control.Padding` property, and returns a reference to the control.
 #### See Also
 * public class Control : Component
 * public class TControl : Control
-### Paint
-
-```csharp
-public static TControl Paint<TControl>(this TControl control, 
-    Action<TControl, PaintEventArgs> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl arg1, PaintEventArgs arg2);
-* public class Control : Component
-* public class PaintEventArgs : EventArgs
-* public class TControl : Control
 ### Parent
 
 ```csharp
@@ -1030,48 +1664,6 @@ public static TControl Parent<TControl>(this TControl control, Control parent)
 
 #### See Also
 * public class Control : Component
-* public class TControl : Control
-### PreviewKeyDown
-
-```csharp
-public static TControl PreviewKeyDown<TControl>(this TControl control, 
-    Action<TControl, PreviewKeyDownEventArgs> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl arg1, PreviewKeyDownEventArgs arg2);
-* public class Control : Component
-* public class PreviewKeyDownEventArgs : EventArgs
-* public class TControl : Control
-### QueryAccessibilityHelp
-
-```csharp
-public static TControl QueryAccessibilityHelp<TControl>(this TControl control, 
-    Action<TControl, QueryAccessibilityHelpEventArgs> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl arg1, QueryAccessibilityHelpEventArgs arg2);
-* public class Control : Component
-* public class QueryAccessibilityHelpEventArgs : EventArgs
-* public class TControl : Control
-### QueryContinueDrag
-
-```csharp
-public static TControl QueryContinueDrag<TControl>(this TControl control, 
-    Action<TControl, QueryContinueDragEventArgs> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl arg1, QueryContinueDragEventArgs arg2);
-* public class Control : Component
-* public class QueryContinueDragEventArgs : EventArgs
 * public class TControl : Control
 ### Region
 
@@ -1085,18 +1677,6 @@ public static TControl Region<TControl>(this TControl control, Region region)
 * public class Control : Component
 * public sealed class Region : MarshalByRefObject
 * public class TControl : Control
-### Resize
-
-```csharp
-public static TControl Resize<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
 ### RightToLeft
 
 ```csharp
@@ -1108,586 +1688,6 @@ public static TControl RightToLeft<TControl>(this TControl control, RightToLeft 
 #### See Also
 * public class Control : Component
 * public enum RightToLeft
-* public class TControl : Control
-### SetAutoSizeChanged
-
-```csharp
-public static TControl SetAutoSizeChanged<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-Hooks the `Control.AutoSizeChanged` event to call the provided `action`, and returns a reference to the control.
-#### Parameters
-
-| Name | Summary |
-:-- | :--
-| control |  |
-| action |  |
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetBackColorChanged
-
-```csharp
-public static TControl SetBackColorChanged<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-Hooks the `Control.BackColorChanged` event to call the provided `action`, and returns a reference to the control.
-#### Parameters
-
-| Name | Summary |
-:-- | :--
-| control |  |
-| action |  |
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetBackgroundImageChanged
-
-```csharp
-public static TControl SetBackgroundImageChanged<TControl>(this TControl control, 
-    Action<TControl> action)
-    where TControl : Control
-```
-
-Hooks the `Control.BackgroundImageChanged` event to call the provided `action`, and returns a reference to the
-control.
-#### Parameters
-
-| Name | Summary |
-:-- | :--
-| control |  |
-| action |  |
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetBackgroundImageLayoutChanged
-
-```csharp
-public static TControl SetBackgroundImageLayoutChanged<TControl>(this TControl control, 
-    Action<TControl> action)
-    where TControl : Control
-```
-
-Hooks the `Control.BackgroundImageLayoutChanged` event to call the provided `action`, and returns a reference to
-the control.
-#### Parameters
-
-| Name | Summary |
-:-- | :--
-| control |  |
-| action |  |
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetBindingContextChanged
-
-```csharp
-public static TControl SetBindingContextChanged<TControl>(this TControl control, 
-    Action<TControl> action)
-    where TControl : Control
-```
-
-Hooks the `Control.BindingContextChanged` event to call the provided `action`, and returns a reference to the
-control.
-#### Parameters
-
-| Name | Summary |
-:-- | :--
-| control |  |
-| action |  |
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetCausesValidationChanged
-
-```csharp
-public static TControl SetCausesValidationChanged<TControl>(this TControl control, 
-    Action<TControl> action)
-    where TControl : Control
-```
-
-Hooks the `Control.CausesValidationChanged` event to call the provided `action`, and returns a reference to the
-control.
-#### Parameters
-
-| Name | Summary |
-:-- | :--
-| control |  |
-| action |  |
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetClientSizeChanged
-
-```csharp
-public static TControl SetClientSizeChanged<TControl>(this TControl control, 
-    Action<TControl> action)
-    where TControl : Control
-```
-
-Hooks the `Control.ClientSizeChanged` event to call the provided `action`, and returns a reference to the control.
-#### Parameters
-
-| Name | Summary |
-:-- | :--
-| control |  |
-| action |  |
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetContextMenuStripChanged
-
-```csharp
-public static TControl SetContextMenuStripChanged<TControl>(this TControl control, 
-    Action<TControl> action)
-    where TControl : Control
-```
-
-Hooks the `Control.ContextMenuStripChanged` event to call the provided `action`, and returns a reference to the
-control.
-#### Parameters
-
-| Name | Summary |
-:-- | :--
-| control |  |
-| action |  |
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetControlAdded
-
-```csharp
-public static TControl SetControlAdded<TControl>(this TControl control, 
-    Action<TControl, ControlEventArgs> action)
-    where TControl : Control
-```
-
-Hooks the `Control.ControlAdded` event to call the provided `action`, and returns a reference to the control.
-#### Parameters
-
-| Name | Summary |
-:-- | :--
-| control |  |
-| action |  |
-
-#### See Also
-* public delegate void Action(TControl arg1, ControlEventArgs arg2);
-* public class Control : Component
-* public class ControlEventArgs : EventArgs
-* public class TControl : Control
-### SetControlRemoved
-
-```csharp
-public static TControl SetControlRemoved<TControl>(this TControl control, 
-    Action<TControl, ControlEventArgs> action)
-    where TControl : Control
-```
-
-Hooks the `Control.ControlRemoved` event to call the provided `action`, and returns a reference to the control.
-#### Parameters
-
-| Name | Summary |
-:-- | :--
-| control |  |
-| action |  |
-
-#### See Also
-* public delegate void Action(TControl arg1, ControlEventArgs arg2);
-* public class Control : Component
-* public class ControlEventArgs : EventArgs
-* public class TControl : Control
-### SetCursorChanged
-
-```csharp
-public static TControl SetCursorChanged<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-Hooks the `Control.CursorChanged` event to call the provided `action`, and returns a reference to the control.
-#### Parameters
-
-| Name | Summary |
-:-- | :--
-| control |  |
-| action |  |
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetDockChanged
-
-```csharp
-public static TControl SetDockChanged<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-Hooks the `Control.DockChanged` event to call the provided `action`, and returns a reference to the control.
-#### Parameters
-
-| Name | Summary |
-:-- | :--
-| control |  |
-| action |  |
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetDragDrop
-
-```csharp
-public static TControl SetDragDrop<TControl>(this TControl control, 
-    Action<TControl, DragEventArgs> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl arg1, DragEventArgs arg2);
-* public class Control : Component
-* public class DragEventArgs : EventArgs
-* public class TControl : Control
-### SetDragEnter
-
-```csharp
-public static TControl SetDragEnter<TControl>(this TControl control, 
-    Action<TControl, DragEventArgs> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl arg1, DragEventArgs arg2);
-* public class Control : Component
-* public class DragEventArgs : EventArgs
-* public class TControl : Control
-### SetDragLeave
-
-```csharp
-public static TControl SetDragLeave<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetDragOver
-
-```csharp
-public static TControl SetDragOver<TControl>(this TControl control, 
-    Action<TControl, DragEventArgs> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl arg1, DragEventArgs arg2);
-* public class Control : Component
-* public class DragEventArgs : EventArgs
-* public class TControl : Control
-### SetEnabledChanged
-
-```csharp
-public static TControl SetEnabledChanged<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetFontChanged
-
-```csharp
-public static TControl SetFontChanged<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetForeColorChanged
-
-```csharp
-public static TControl SetForeColorChanged<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetHandleCreated
-
-```csharp
-public static TControl SetHandleCreated<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetHandleDestroyed
-
-```csharp
-public static TControl SetHandleDestroyed<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetHelpRequested
-
-```csharp
-public static TControl SetHelpRequested<TControl>(this TControl control, 
-    Action<TControl, HelpEventArgs> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl arg1, HelpEventArgs arg2);
-* public class Control : Component
-* public class HelpEventArgs : EventArgs
-* public class TControl : Control
-### SetInvalidated
-
-```csharp
-public static TControl SetInvalidated<TControl>(this TControl control, 
-    Action<TControl, InvalidateEventArgs> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl arg1, InvalidateEventArgs arg2);
-* public class Control : Component
-* public class InvalidateEventArgs : EventArgs
-* public class TControl : Control
-### SetLocationChanged
-
-```csharp
-public static TControl SetLocationChanged<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetLostFocus
-
-```csharp
-public static TControl SetLostFocus<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetMarginChanged
-
-```csharp
-public static TControl SetMarginChanged<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetMouseCaptureChanged
-
-```csharp
-public static TControl SetMouseCaptureChanged<TControl>(this TControl control, 
-    Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetPaddingChanged
-
-```csharp
-public static TControl SetPaddingChanged<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetParentChanged
-
-```csharp
-public static TControl SetParentChanged<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetRegionChanged
-
-```csharp
-public static TControl SetRegionChanged<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetRightToLeftChanged
-
-```csharp
-public static TControl SetRightToLeftChanged<TControl>(this TControl control, 
-    Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetSizeChanged
-
-```csharp
-public static TControl SetSizeChanged<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetStyleChanged
-
-```csharp
-public static TControl SetStyleChanged<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetSystemColorsChanged
-
-```csharp
-public static TControl SetSystemColorsChanged<TControl>(this TControl control, 
-    Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetTabIndexChanged
-
-```csharp
-public static TControl SetTabIndexChanged<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetTabStopChanged
-
-```csharp
-public static TControl SetTabStopChanged<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetTextChanged
-
-```csharp
-public static TControl SetTextChanged<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetValidated
-
-```csharp
-public static TControl SetValidated<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
-* public class TControl : Control
-### SetVisibleChanged
-
-```csharp
-public static TControl SetVisibleChanged<TControl>(this TControl control, Action<TControl> action)
-    where TControl : Control
-```
-
-
-#### See Also
-* public delegate void Action(TControl obj);
-* public class Control : Component
 * public class TControl : Control
 ### Site
 

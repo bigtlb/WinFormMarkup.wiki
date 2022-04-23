@@ -17,9 +17,9 @@ Inherits:
 * [CustomPlaces](#CustomPlaces)
 * [DefaultExt](#DefaultExt)
 * [FileName](#FileName)
-* [FileOk](#FileOk)
 * [Filter](#Filter)
 * [InitialDirectory](#InitialDirectory)
+* [OnFileOk](#OnFileOk)
 * [RestoreDirectory](#RestoreDirectory)
 * [ShowHelp](#ShowHelp)
 * [SupportMultiDottedExtensions](#SupportMultiDottedExtensions)
@@ -106,20 +106,6 @@ public static TFileDialog FileName<TFileDialog>(this TFileDialog dialog, string 
 #### See Also
 * public abstract class FileDialog : CommonDialog
 * public class TFileDialog : FileDialog
-### FileOk
-
-```csharp
-public static TFileDialog FileOk<TFileDialog>(this TFileDialog dialog, 
-    Action<TFileDialog, CancelEventArgs> action)
-    where TFileDialog : FileDialog
-```
-
-
-#### See Also
-* public delegate void Action(TFileDialog arg1, CancelEventArgs arg2);
-* public class CancelEventArgs : EventArgs
-* public abstract class FileDialog : CommonDialog
-* public class TFileDialog : FileDialog
 ### Filter
 
 ```csharp
@@ -140,6 +126,20 @@ public static TFileDialog InitialDirectory<TFileDialog>(this TFileDialog dialog,
 
 
 #### See Also
+* public abstract class FileDialog : CommonDialog
+* public class TFileDialog : FileDialog
+### OnFileOk
+
+```csharp
+public static TFileDialog OnFileOk<TFileDialog>(this TFileDialog dialog, 
+    Action<TFileDialog, CancelEventArgs> action)
+    where TFileDialog : FileDialog
+```
+
+
+#### See Also
+* public delegate void Action(TFileDialog arg1, CancelEventArgs arg2);
+* public class CancelEventArgs : EventArgs
 * public abstract class FileDialog : CommonDialog
 * public class TFileDialog : FileDialog
 ### RestoreDirectory
