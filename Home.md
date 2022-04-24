@@ -38,7 +38,7 @@ public class MainWindow : Form
                     .DropDownItems(
                         new ToolStripMenuItem("E&xit")
                             .Keys(Keys.Alt | Keys.F4)
-                            .Clicked(_ => Application.Exit())
+                            .OnClick(_ => Application.Exit())
                     ))
             .Controls(
                         new Label()
